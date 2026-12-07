@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProcessStopper</string>
+    <string name="accessibility_service_label">ProcessStopper Auto Force-Stop</string>
+    <string name="accessibility_service_description">Automates tapping Force Stop on the system App Info screen so you can stop running apps without root.</string>
+    <string name="search_hint">Search apps or package name…</string>
+    <string name="grant_usage_access">Grant Usage Access</string>
+    <string name="enable_accessibility">Enable Auto Force-Stop</string>
+    <string name="stop_button">Stop</string>
+    <string name="stop_all_recent">Stop All Recent</string>
+</resources>
